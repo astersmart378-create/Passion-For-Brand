@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passion For Brand | Luxury Collection</title>
+<style>
+:root{--gold:#c9a45c;--black:#101010}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f8f7f4;color:#222}
+header{background:var(--black);color:white;padding:22px 16px;text-align:center}
+.logo{font-family:Georgia,serif;letter-spacing:3px;font-size:24px;color:var(--gold)}
+.subtitle{font-size:11px;letter-spacing:3px;margin-top:8px}
+nav{display:flex;justify-content:center;gap:18px;align-items:center;margin-top:20px}
+nav a{color:white;text-decoration:none;font-size:13px}
+button{cursor:pointer}
+.lang{background:none;color:var(--gold);border:1px solid var(--gold);padding:7px 12px;border-radius:4px}
+.hero{background:linear-gradient(135deg,#111,#333);color:white;text-align:center;padding:72px 18px}
+.hero h1{font-family:Georgia,serif;color:var(--gold);font-size:34px;margin:0 0 18px}
+.hero p{line-height:1.8;color:#ddd}
+.hero a{display:inline-block;background:var(--gold);color:#111;padding:13px 25px;text-decoration:none;margin-top:20px}
+section{padding:50px 18px;max-width:1100px;margin:auto}
+h2{text-align:center;font-family:Georgia,serif;font-size:28px}
+.line{height:2px;width:55px;background:var(--gold);margin:15px auto 35px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;box-shadow:0 4px 18px #00000012;border-radius:8px;overflow:hidden}
+.photo{height:240px;background:linear-gradient(145deg,#eee9e1,#d6cabb);display:flex;align-items:center;justify-content:center}
+.photo svg{width:75%;height:75%}
+.details{padding:20px;text-align:center}
+.details h3{margin:0 0 12px;font-size:17px}
+.price{font-size:23px;font-weight:bold;color:#9c7735;margin-bottom:14px}
+.order{background:#252525;color:#fff;border:0;padding:12px;width:100%;border-radius:4px}
+.order:disabled{opacity:.55;cursor:not-allowed}
+.note{text-align:center;font-size:12px;color:#777;margin-top:24px}
+.about{text-align:center;line-height:2;color:#555}
+footer{background:#111;color:#aaa;text-align:center;padding:30px 15px;font-size:13px}
+footer strong{color:var(--gold)}
+@media(max-width:520px){.hero{padding:55px 15px}.hero h1{font-size:29px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.photo{height:165px}.details{padding:12px}.details h3{font-size:14px}.price{font-size:19px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">PASSION FOR BRAND</div>
+<div class="subtitle">LUXURY COLLECTION</div>
+<nav>
+<a href="#collection" data-ar="المجموعة" data-en="Collection">المجموعة</a>
+<a href="#about" data-ar="من نحن" data-en="About Us">من نحن</a>
+<button class="lang" onclick="toggleLanguage()">English</button>
+</nav>
+</header>
+
+<div class="hero">
+<h1>PASSION FOR BRAND</h1>
+<p data-ar="أناقة استثنائية وتفاصيل تعكس ذوقك الراقي" data-en="Exceptional elegance, timeless details and beautiful style">أناقة استثنائية وتفاصيل تعكس ذوقك الراقي</p>
+<a href="#collection" data-ar="تسوقي المجموعة" data-en="Explore Collection">تسوقي المجموعة</a>
+</div>
+
+<section id="collection">
+<h2 data-ar="مجموعتنا المختارة" data-en="Our Collection">مجموعتنا المختارة</h2>
+<div class="line"></div>
+<div class="products" id="products"></div>
+<p class="note" data-ar="الأسعار تجريبية. صور المنتجات توضيحية وسيتم استبدالها بالصور الأصلية." data-en="Demo prices. Product illustrations will be replaced with actual photos.">الأسعار تجريبية. صور المنتجات توضيحية وسيتم استبدالها بالصور الأصلية.</p>
+</section>
+
+<section id="about">
+<h2 data-ar="عن Passion For Brand" data-en="About Passion For Brand">عن Passion For Brand</h2>
+<div class="line"></div>
+<p class="about" data-ar="نقدم مجموعة مختارة من الحقائب والإكسسوارات بتصاميم أنيقة تناسب مختلف المناسبات. هدفنا أن نجعل تجربة اختيار القطعة المميزة بسيطة وممتعة." data-en="Discover a curated selection of stylish handbags and accessories for every occasion. Our goal is to make finding your favorite piece simple and enjoyable.">نقدم مجموعة مختارة من الحقائب والإكسسوارات بتصاميم أنيقة تناسب مختلف المناسبات. هدفنا أن نجعل تجربة اختيار القطعة المميزة بسيطة وممتعة.</p>
+</section>
+
+<footer>
+<strong>PASSION FOR BRAND</strong>
+<p>© 2026 Passion For Brand</p>
+</footer>
+
+<script>
+let language="ar";
+const items=[
+{ar:"حقيبة كلاسيكية",en:"Classic Handbag",price:129,color:"#43302c"},
+{ar:"حقيبة أنيقة",en:"Elegant Handbag",price:149,color:"#a77b58"},
+{ar:"حقيبة مسائية",en:"Evening Bag",price:179,color:"#262326"},
+{ar:"حقيبة يومية",en:"Everyday Bag",price:149,color:"#b7a18d"},
+{ar:"محفظة أنيقة",en:"Elegant Wallet",price:129,color:"#6b3034"}
+];
+function illustration(color){
+return `<svg viewBox="0 0 240 200" role="img" aria-label="Handbag illustration">
+<path d="M83 82V63c0-49 74-49 74 0v19" fill="none" stroke="${color}" stroke-width="13" stroke-linecap="round"/>
+<rect x="39" y="77" width="162" height="107" rx="20" fill="${color}"/>
+<path d="M45 112Q120 151 195 112" fill="none" stroke="#ffffff" stroke-opacity=".24" stroke-width="3"/>
+<rect x="109" y="117" width="22" height="16" rx="4" fill="#c9a45c"/>
+</svg>`;
+}
+function render(){
+document.getElementById("products").innerHTML=items.map((p,i)=>`
+<article class="card">
+<div class="photo">${illustration(p.color)}</div>
+<div class="details">
+<h3>${language==="ar"?p.ar:p.en} ${i+1}</h3>
+<div class="price">₪ ${p.price}</div>
+<button class="order" disabled>${language==="ar"?"الطلب عبر واتساب قريباً":"WhatsApp Orders Coming Soon"}</button>
+</div>
+</article>`).join("");
+document.querySelectorAll("[data-ar]").forEach(el=>{
+el.textContent=el.dataset[language];
+});
+document.querySelector(".lang").textContent=language==="ar"?"English":"العربية";
+document.documentElement.lang=language;
+document.documentElement.dir=language==="ar"?"rtl":"ltr";
+}
+function toggleLanguage(){
+language=language==="ar"?"en":"ar";
+render();
+}
+render();
+</script>
+</body>
+</html>
